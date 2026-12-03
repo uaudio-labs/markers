@@ -5,6 +5,12 @@ name, color, recall and organize them, and select the time between them.
 
 Requires LUNA 3.1.1 or later.
 
+The list shows each marker's color, name, position and length (the time to the next marker).
+Add a marker at the playhead with **+ Marker**, step between markers with the arrows, search
+by name, and sort by position or name.
+
+![Markers listing a song's sections, from Intro to Outro](screenshot.png)
+
 ## Install
 
 1. Download `markers.lunaaddon` from the latest release on this repository's **Releases**
