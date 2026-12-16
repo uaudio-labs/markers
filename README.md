@@ -59,6 +59,22 @@ to the next one, and **Set to playhead**, which moves the marker to the playhead
 Colors are LUNA's own 16 marker colors, and new markers take the next color the way LUNA's
 do. Each edit is one undo step in LUNA, including changes to several markers at once.
 
+### On a phone or tablet
+
+In a LUNA that can open Add Ons on another device, Markers can also run in a browser on a phone
+or tablet on the same network as the computer:
+
+1. In LUNA, choose **Add Ons > Open on Device...**, or click the phone icon on Markers' row in
+   the Add Ons browser.
+2. Scan the code LUNA shows with the phone or tablet and open the link.
+3. Enter the code the phone or tablet shows in LUNA. LUNA remembers the device; remove it in
+   **Settings > Add Ons > Devices**.
+
+On a touch screen the list has larger rows and controls and leaves out the # and Length
+columns, the search row and **?**. Transport buttons take the search row's place: return to
+zero, stop, play, record and loop. Tap a marker to select it, **double-tap** to select from it
+to the next marker, and **press and hold** to open its details.
+
 ### Organize
 
 - Filter the list by name, comment or number.
